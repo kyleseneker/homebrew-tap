@@ -16,14 +16,16 @@ jobs:
         os: [ubuntu-latest, ubuntu-24.04-arm, macos-latest]
     runs-on: ${{ matrix.os }}
     steps:
-      - name: Install it as anyone would
+      - name: Install everything as anyone would
         run: |
           if [ "$RUNNER_OS" = Linux ]; then
             command -v /home/linuxbrew/.linuxbrew/bin/brew || NONINTERACTIVE=1 bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
             eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv)"
           fi
-          brew install kyleseneker/tap/goedit
-          goedit --version
-          brew test kyleseneker/tap/goedit
-          brew audit --strict kyleseneker/tap/goedit
-          brew uninstall goedit
+          brew tap kyleseneker/tap
+          for file in "$(brew --repository kyleseneker/tap)"/Formula/*.rb; do
+            name=kyleseneker/tap/$(basename "$file" .rb)
+            brew install "$name"
+            brew test "$name"
+            brew audit --strict "$name"
+          done
