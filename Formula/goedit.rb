@@ -5,23 +5,23 @@ class Goedit < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/kyleseneker/goedit/releases/download/v0.6.1/goedit_darwin_arm64.tar.gz"
-      sha256 "fdda33fa506eb6ce0870d0185a1b01cee42ac3f8a823740a48685e1eee68b5f1"
+      url "https://github.com/kyleseneker/goedit/releases/download/v0.6.2/goedit_darwin_arm64.tar.gz"
+      sha256 "badcbf9993a66607aff18eab521fb70210920b1a20b532b495a153c10b641199"
     end
     on_intel do
-      url "https://github.com/kyleseneker/goedit/releases/download/v0.6.1/goedit_darwin_amd64.tar.gz"
-      sha256 "c7837109c5305008308d0f4b4774c1c70fcbd2ded895b48ace019f4a784c8f5a"
+      url "https://github.com/kyleseneker/goedit/releases/download/v0.6.2/goedit_darwin_amd64.tar.gz"
+      sha256 "ced077b8d79349e6949f107b68f3153b06bd90cec60e634d328204c8aa6a1f60"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/kyleseneker/goedit/releases/download/v0.6.1/goedit_linux_arm64.tar.gz"
-      sha256 "6cec53639792f1a1e53bd7f0424a64c4786beba2c302fa0d3a6cf46499ceffd2"
+      url "https://github.com/kyleseneker/goedit/releases/download/v0.6.2/goedit_linux_arm64.tar.gz"
+      sha256 "0646e590390089047a076ff3388f0159b56c50455b96f82376ef2ba3c9572dbc"
     end
     on_intel do
-      url "https://github.com/kyleseneker/goedit/releases/download/v0.6.1/goedit_linux_amd64.tar.gz"
-      sha256 "f4acd14234cb962a2f16eae064c399b4a0475578240eaf5cb465fe188a277c4c"
+      url "https://github.com/kyleseneker/goedit/releases/download/v0.6.2/goedit_linux_amd64.tar.gz"
+      sha256 "9d336eb84bc7532884631e350494d54e0ee637b93f61db5c55fce72bfb52ed52"
     end
   end
 
