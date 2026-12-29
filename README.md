@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/assets/logo.svg" height="160" alt="">
+</p>
+
 <h1 align="center">Homebrew Tap</h1>
 
 <p align="center">
